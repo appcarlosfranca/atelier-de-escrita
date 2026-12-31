@@ -1,6 +1,6 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v3';
+const CACHE=PREFIX+'20261231-v4';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
   "./",
