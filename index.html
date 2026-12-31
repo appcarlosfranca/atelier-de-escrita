@@ -9,6 +9,79 @@ main{max-width:1200px;margin:auto;padding:1.6rem 1.4rem 4rem}.layout{display:gri
 #ideas{max-width:1100px;margin:auto}.notebook-head{margin-bottom:1.2rem}.eyebrow{font-size:.75rem;font-weight:750;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}.notebook-head h1{font-size:clamp(2.3rem,5vw,3.45rem)}.notebook-layout{display:grid;grid-template-columns:minmax(250px,320px) minmax(0,1fr);gap:1rem;align-items:start}.notebook-panel{background:var(--paper);border:1px solid var(--line);padding:1.2rem;border-radius:15px}.notebook-panel h2{font-size:1.5rem}.filter-row{display:flex;gap:.5rem;align-items:center}.idea-list{display:grid;gap:.6rem;margin-top:1rem;max-height:65vh;overflow:auto}.idea-item{width:100%;text-align:left;white-space:normal;font-weight:500;padding:.8rem;background:var(--paper);border-color:var(--line);color:var(--text);line-height:1.4}.idea-item[aria-current=true]{border-color:var(--accent);background:#e7efe4}.idea-item small{display:block;color:var(--muted);margin-top:.4rem}.idea-item strong{overflow-wrap:anywhere}.field-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}#ideaBody{min-height:280px}#status{min-height:1.6em}.divider{padding-top:1rem;border-top:1px solid var(--line)}.warn{background:#fff3d1;padding:1rem;border:1px solid #e3bd73;border-radius:10px;color:#624517}.footer{text-align:center;font-size:.8rem;color:var(--muted);padding:2rem}.empty{font-size:.95rem;color:var(--muted)}[hidden]{display:none!important}.mobile-toc{display:none}
 @media(max-width:760px){header{position:static;flex-wrap:wrap;padding:.9rem 1rem}.brand{white-space:normal}main{padding:1rem .65rem 3rem}.layout{display:block}.sidebar{display:none}.mobile-toc{display:block;margin-bottom:.8rem;padding:.7rem;background:var(--paper);border:1px solid var(--line);border-radius:12px}.mobile-toc summary{font-weight:700;color:var(--ink);cursor:pointer}.mobile-toc a{display:block;padding:.3rem}.chapter{scroll-margin-top:12px}.page{padding:1rem 1.1rem}.notebook-layout{grid-template-columns:1fr}.idea-list{max-height:260px}.workbook,.field-row,.roadmap{grid-template-columns:1fr}.tab button{font-size:.8rem}table{font-size:.82rem}th,td{padding:.5rem}.actions button{flex-grow:1}.illustration{max-width:230px}.illustration.wide{max-width:100%}}
 @media print{header,.sidebar,.mobile-toc,.footer,.actions,#ideas{display:none!important}main,.page{padding:0;margin:0;max-width:none;border:none;box-shadow:none;background:white}.layout{display:block}.chapter{break-inside:auto}figure,table{break-inside:avoid}}
+
+/* Densidade compacta: padrão em zoom normal, sem alterar o conteúdo ou a memória local. */
+body{font-size:15.5px;line-height:1.48}
+h1{font-size:clamp(2rem,4.5vw,2.65rem);letter-spacing:-.045em;margin:.15em 0 .23em}
+h2{font-size:clamp(1.45rem,2.8vw,1.95rem);margin:.08em 0 .45em;letter-spacing:-.025em}
+h3{font-size:1.19rem;margin:.85em 0 .35em}
+p{margin:.42em 0}
+header{padding:.55rem max(.95rem,calc((100% - 1280px)/2));gap:.65rem}
+.brand svg{width:27px;height:27px}.tabs{gap:.3rem}
+.tabs button{min-height:42px;padding:.45rem .72rem;font-size:.82rem}
+main{max-width:1320px;padding:.85rem 1.2rem 2.5rem}
+.layout{grid-template-columns:205px minmax(0,1fr);gap:1.1rem}
+.sidebar{top:74px;max-height:calc(100vh - 90px);padding-right:5px}
+.sidebar h2{margin:.15em 0 .5em}.sidebar a{padding:.32rem 0;font-size:.81rem;line-height:1.28}
+.page{max-width:1050px;padding:clamp(1.05rem,2.6vw,2rem);border-radius:12px;margin:0;width:100%}
+.page>p:first-child{font-size:.68rem}
+.page>p:nth-of-type(2){font-size:.97rem}
+.page>p:nth-of-type(3){font-size:1.05rem;padding:.62rem .85rem;border-left-width:3px;margin:.65rem 0}
+.chapter{display:flow-root;margin-top:1.7rem;padding-top:.8rem;scroll-margin-top:76px}
+.section-no{font-size:.68rem;letter-spacing:.13em}
+.label{margin:.8rem 0 .08rem}.label+p{margin-top:.15rem}.feature{font-size:1.4rem}
+.illustration{width:min(100%,180px);margin:.45rem auto .6rem}
+.illustration.wide{width:min(100%,250px)}
+.illustration figcaption{font-size:.68rem;line-height:1.3}
+.diagram{margin:.65rem auto;width:min(100%,330px)}.diagram svg{max-height:205px}
+.tension{width:min(100%,520px)}
+.table-wrap{margin:.5rem 0}
+table{font-size:.88rem;line-height:1.35}th,td{padding:.39rem .55rem}
+hr{margin:.55rem 0;clear:both}
+.roadmap{gap:.42rem;margin:.5rem 0}.roadmap li{padding:.58rem .7rem;border-radius:7px}
+.actions{gap:.38rem;margin:.65rem 0}
+.hint{font-size:.82rem}.bullet{padding-left:.65rem}
+label{margin:.48rem 0 .15rem;font-size:.85rem}
+input,select,textarea{padding:.43rem .62rem;font-size:.92rem;line-height:1.4}
+textarea,.workbook textarea{min-height:62px}
+.workbook{gap:0 .6rem}
+#ideas{max-width:1240px}.notebook-head{margin-bottom:.7rem}.notebook-head h1{font-size:clamp(2rem,4.5vw,2.5rem)}
+.notebook-layout{grid-template-columns:minmax(220px,290px) minmax(0,1fr);gap:.7rem}
+.notebook-panel{padding:.8rem;border-radius:10px}.notebook-panel h2{font-size:1.25rem}
+.idea-list{margin-top:.65rem;gap:.4rem}.idea-item{padding:.55rem .7rem}
+#ideaBody{min-height:205px}.divider{padding-top:.65rem}.footer{padding:1.1rem}
+@media(min-width:761px){
+  #s3 .illustration,#s5 .illustration {float:right;margin:.35rem 0 .55rem 1.1rem;width:215px}
+  #s4 .illustration{float:right;margin:.3rem 0 .5rem .95rem;width:145px}
+  #s4 h3{clear:both}
+  #s4 .table-wrap{overflow-x:auto}
+}
+@media(max-width:760px){
+  body{font-size:14.5px;line-height:1.5}
+  header{padding:.46rem .65rem;gap:.35rem}
+  .tabs button{min-height:44px;padding:.43rem .65rem}
+  main{padding:.55rem .4rem 1.4rem}
+  .layout{display:block}
+  .page{padding:.75rem .85rem;border-radius:9px}
+  h1{font-size:clamp(1.85rem,7.5vw,2.3rem)}
+  h2{font-size:1.43rem}
+  h3{font-size:1.12rem}
+  .page>p:nth-of-type(3){font-size:.99rem;padding:.5rem .65rem}
+  .chapter{margin-top:1.35rem;padding-top:.65rem;scroll-margin-top:10px}
+  .mobile-toc{margin-bottom:.4rem;padding:.35rem .65rem}
+  .mobile-toc a{padding:.17rem 0}
+  .illustration{width:min(100%,150px)}.illustration.wide{width:min(100%,220px)}
+  .diagram{width:min(100%,280px);margin:.45rem auto}.tension{width:100%}
+  .table-wrap{margin:.42rem 0}th,td{padding:.34rem .42rem;font-size:.81rem}
+  .roadmap{grid-template-columns:repeat(2,minmax(0,1fr));gap:.33rem}
+  .roadmap li{padding:.48rem .45rem;font-size:.82rem;gap:.3rem}
+  .notebook-layout{grid-template-columns:1fr}.notebook-panel{padding:.68rem}
+  .workbook,.field-row{grid-template-columns:1fr}
+  .actions button{min-height:44px}
+}
+@media(max-width:360px){.roadmap{grid-template-columns:1fr}}
+@media print{.page{padding:0;max-width:none}.chapter{margin-top:.9rem;padding-top:.6rem}header,.sidebar,.mobile-toc,.footer,.actions,#ideas{display:none!important}}
+
 </style></head><body><header><div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 10q12-3 20 6q8-9 20-6v28q-12-3-20 6Q16 35 4 38Z" fill="none" stroke="#ead5ae" stroke-width="2.5"/><path d="M24 16v28" stroke="#ead5ae" stroke-width="2.5"/></svg><span>Atelier de escrita</span></div><div class="tabs" role="tablist" aria-label="Área de trabalho"><button id="tab-guide" role="tab" aria-selected="true" aria-controls="guide">Guia permanente</button><button id="tab-ideas" role="tab" aria-selected="false" aria-controls="ideas">Caderno de ideias</button></div></header><main><p id="storageWarning" class="warn" hidden></p><div id="guide" role="tabpanel" aria-labelledby="tab-guide">
 <details class="mobile-toc"><summary>Sumário do guia</summary><a href="#s1">1. Escolha um método de escrita</a><a href="#s2">2. A ordem recomendada de trabalho</a><a href="#s3">3. Ideia, premissa e tema</a><a href="#s4">4. Construção dos personagens</a><a href="#s5">5. Ambiente, narrador e ponto de vista</a><a href="#s6">6. Enredo principal e subtramas</a><a href="#s7">7. Estrutura narrativa em três atos</a><a href="#s8">8. Cronologia, mapa mental ou capítulos?</a><a href="#s9">9. Como escrever uma cena</a><a href="#s10">10. Modelo interativo de planejamento</a><a href="#s11">11. Escrita do primeiro manuscrito</a><a href="#s12">12. Revisão literária</a><a href="#s13">13. Formação e referências gratuitas</a></details>
 <div class="layout"><aside class="sidebar"><h2>Sumário</h2><a href="#s1">1. Escolha um método de escrita</a><a href="#s2">2. A ordem recomendada de trabalho</a><a href="#s3">3. Ideia, premissa e tema</a><a href="#s4">4. Construção dos personagens</a><a href="#s5">5. Ambiente, narrador e ponto de vista</a><a href="#s6">6. Enredo principal e subtramas</a><a href="#s7">7. Estrutura narrativa em três atos</a><a href="#s8">8. Cronologia, mapa mental ou capítulos?</a><a href="#s9">9. Como escrever uma cena</a><a href="#s10">10. Modelo interativo de planejamento</a><a href="#s11">11. Escrita do primeiro manuscrito</a><a href="#s12">12. Revisão literária</a><a href="#s13">13. Formação e referências gratuitas</a><div class="actions"><button id="printGuide">Imprimir / PDF</button></div></aside><article class="page"><p class='label'><strong>FORMAÇÃO LITERÁRIA · TÉCNICA NARRATIVA</strong></p><h1>Como escrever um romance</h1><p>Guia prático de planejamento, composição e revisão literária para França.</p><p><em>Escrever um romance não exige conhecer antecipadamente todos os acontecimentos. Exige compreender como personagens, conflitos e acontecimentos se articulam para construir uma narrativa significativa.</em></p><p>A experiência com poesia e literatura infantojuvenil oferece uma base para a construção da linguagem, da sensibilidade e da imaginação. No romance, acrescenta-se o desafio de sustentar uma narrativa extensa, coerente e progressiva.</p><section id="s1" class="chapter"><span class="section-no">01</span><h2>Escolha um método de escrita</h2><p>Existem três abordagens principais, sem que uma seja necessariamente superior às demais.</p><p class='label'><strong>Planejamento prévio</strong></p><p>Organizar personagens, conflitos, acontecimentos e capítulos antes de escrever.</p><hr><p class='label'><strong>Escrita por descoberta</strong></p><p>Partir de uma ideia ou personagem e descobrir a história durante a escrita.</p><hr><p class='label'><strong>Método híbrido</strong></p><p>Planejar os elementos fundamentais, preservando liberdade para descobertas durante a composição.</p><p>Minha indicação para quem está começando a escrever romances.</p><p>O planejamento deve funcionar como orientação, não como obrigação. Uma descoberta durante a escrita pode justificar a alteração de todo o enredo.</p></section><section id="s2" class="chapter"><span class="section-no">02</span><h2>A ordem recomendada de trabalho</h2><p>Essa sequência é uma proposta de trabalho, não uma regra universal. Algumas etapas naturalmente se sobrepõem.</p><ol class="roadmap"><li>Premissa, tema e público</li><li>Protagonista e conflito central</li><li>Personagens secundários</li><li>Universo, narrador e pesquisa</li><li>Enredo, subtramas e cronologia</li><li>Planejamento das cenas</li><li>Primeiro manuscrito</li><li>Revisão e reescrita</li></ol></section><section id="s3" class="chapter"><span class="section-no">03</span><h2>Ideia, premissa e tema</h2><p>Antes de desenvolver dezenas de personagens, estabeleça o núcleo da história.</p><p>Utilizaremos um romance infantojuvenil fictício, intitulado <em>A Cidade das Cartas Perdidas</em>, como exemplo ao longo deste guia.</p><figure class="illustration wide"><svg viewBox="0 0 320 220" role="img" aria-label="Desenho original de uma antiga agência dos Correios, com cartas e envelope." xmlns="http://www.w3.org/2000/svg"><rect width="320" height="220" rx="10" fill="#f1e9d6"/><path d="M0 160Q150 95 320 154V220H0Z" fill="#b4c3aa"/><circle cx="280" cy="40" r="29" fill="#d6aa65"/><path d="M45 84 155 28 265 84Z" fill="#9a5c47"/><rect x="63" y="84" width="185" height="110" rx="2" fill="#ece2c7"/><rect x="137" y="110" width="42" height="84" rx="18" fill="#405c53"/><rect x="82" y="110" width="37" height="34" rx="3" fill="#b9cccc"/><rect x="196" y="110" width="37" height="34" rx="3" fill="#b9cccc"/><text x="155" y="79" text-anchor="middle" font-size="11" fill="#fff6de" font-weight="bold">CORREIOS</text><path d="M26 184L100 170 117 207 41 219Z" fill="#e8d6ac" stroke="#9a6f44" stroke-width="2"/><path d="m26 184 47 10 27-24" stroke="#9a6f44" fill="none" stroke-width="2"/></svg><figcaption>Cartas esquecidas · ilustração original</figcaption></figure><h3 class="feature">A Cidade das Cartas Perdidas</h3><p>Exemplo original · Mistério infantojuvenil</p><p>Uma menina descobre uma correspondência antiga que pode esclarecer o desaparecimento da biblioteca de sua cidade.</p><hr><p><strong>Ideia:</strong> cartas esquecidas guardam segredos.</p><p><strong>Premissa:</strong> uma menina precisa decifrar cartas antigas antes que uma agência dos Correios abandonada seja demolida.</p><p><strong>Tema:</strong> memória, pertencimento e coragem.</p><p><strong>Público:</strong> leitores de 10 a 14 anos.</p><p><strong>Gênero:</strong> aventura e mistério.</p><p>A ideia é o ponto de partida. A premissa apresenta a situação narrativa. O tema corresponde àquilo que a obra investiga em profundidade.</p></section><section id="s4" class="chapter"><span class="section-no">04</span><h2>Construção dos personagens</h2><p>Não é necessário criar todos os personagens antes de começar. Desenvolva-os proporcionalmente à importância narrativa.</p><figure class='diagram'><svg viewBox="0 0 340 225" width="100%" xmlns="http://www.w3.org/2000/svg"><ellipse cx="170" cy="111" rx="158" ry="103" fill="#94a3b8" fill-opacity=".10" stroke="#94a3b8" /><ellipse cx="170" cy="121" rx="114" ry="73" fill="#64748b" fill-opacity=".13" stroke="#64748b" /><ellipse cx="170" cy="132" rx="65" ry="40" fill="#0d9488" fill-opacity=".18" stroke="#0d9488" /><text x="170" y="29" font-size="11" font-weight="600" text-anchor="middle" fill="currentColor">TERCEIRO PLANO</text><text x="170" y="43" font-size="10" text-anchor="middle" fill="currentColor">Figurantes e personagens incidentais</text><text x="170" y="70" font-size="11" font-weight="600" text-anchor="middle" fill="currentColor">SEGUNDO PLANO</text><text x="170" y="84" font-size="10" text-anchor="middle" fill="currentColor">Coadjuvantes</text><text x="170" y="124" font-size="11" font-weight="600" text-anchor="middle" fill="currentColor">PRIMEIRO PLANO</text><text x="170" y="140" font-size="10" text-anchor="middle" fill="currentColor">Protagonista</text><text x="170" y="153" font-size="10" text-anchor="middle" fill="currentColor">Antagonista central</text></svg>
