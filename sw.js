@@ -1,6 +1,6 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v7';
+const CACHE=PREFIX+'20261231-v8';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
   "./",
@@ -94,7 +94,10 @@ const PUBLIC_FILES=[
   "assets/hobbit-mapa-jornada.svg",
   "assets/hobbit-curva-tensao.svg",
   "assets/alquimista-espelhos.svg",
-  "assets/alquimista-jornada-circular.svg"
+  "assets/alquimista-jornada-circular.svg",
+  "assets/mosqueteiros-rede.svg",
+  "assets/mosqueteiros-convergencia.svg",
+  "assets/mosqueteiros-ondas.svg"
 ];
 const KNOWN=new Set(PUBLIC_FILES.map(p=>new URL(p,BASE).href));
 const INDEX = new URL('index.html',BASE).href;
