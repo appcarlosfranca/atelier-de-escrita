@@ -1,8 +1,29 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v10';
+const CACHE=PREFIX+'20261231-v11';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/guia-turistico-alzira.webp",
+  "assets/guia-turistico-cidade.webp",
+  "assets/guia-turistico-coadjuvantes.webp",
+  "assets/guia-turistico-espacos.webp",
+  "assets/guia-turistico-estacao.webp",
+  "assets/guia-turistico-henrique-descoberta.webp",
+  "assets/guia-turistico-henrique-horizonte.webp",
+  "assets/guia-turistico-henrique.webp",
+  "assets/guia-turistico-malu.webp",
+  "assets/guia-turistico-mapa.webp",
+  "assets/guia-turistico-marta.webp",
+  "assets/guia-turistico-moradores.webp",
+  "assets/guia-turistico-oficina.webp",
+  "assets/guia-turistico-orlando.webp",
+  "assets/guia-turistico-padaria.webp",
+  "assets/guia-turistico-passeio.webp",
+  "assets/guia-turistico-planejamento.webp",
+  "assets/guia-turistico-praca.webp",
+  "assets/guia-turistico-tiago.webp",
+  "assets/guia-turistico-trilha.webp",
+
   "./",
   "index.html",
   "manifest.webmanifest",
