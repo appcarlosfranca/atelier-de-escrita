@@ -1,8 +1,28 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v11';
+const CACHE=PREFIX+'20261231-v12';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/museu-amanhas-amizade.webp",
+  "assets/museu-amanhas-baltazar.webp",
+  "assets/museu-amanhas-cena.webp",
+  "assets/museu-amanhas-cidade.webp",
+  "assets/museu-amanhas-descoberta.webp",
+  "assets/museu-amanhas-escolha.webp",
+  "assets/museu-amanhas-espacos.webp",
+  "assets/museu-amanhas-lia-confianca.webp",
+  "assets/museu-amanhas-lia-incerteza.webp",
+  "assets/museu-amanhas-lia.webp",
+  "assets/museu-amanhas-moradores.webp",
+  "assets/museu-amanhas-objetos.webp",
+  "assets/museu-amanhas-perda.webp",
+  "assets/museu-amanhas-plano-baltazar.webp",
+  "assets/museu-amanhas-relogio.webp",
+  "assets/museu-amanhas-sala-final.webp",
+  "assets/museu-amanhas-sumicos.webp",
+  "assets/museu-amanhas-tomas.webp",
+  "assets/museu-amanhas-vitrines.webp",
+
   "assets/guia-turistico-alzira.webp",
   "assets/guia-turistico-cidade.webp",
   "assets/guia-turistico-coadjuvantes.webp",
