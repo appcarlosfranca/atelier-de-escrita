@@ -1,8 +1,28 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v13';
+const CACHE=PREFIX+'20270101-v14';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/ilha-movel-bento.webp",
+  "assets/ilha-movel-cais.webp",
+  "assets/ilha-movel-celeste.webp",
+  "assets/ilha-movel-comparacao.webp",
+  "assets/ilha-movel-confronto.webp",
+  "assets/ilha-movel-despedida.webp",
+  "assets/ilha-movel-espacos.webp",
+  "assets/ilha-movel-expedicao.webp",
+  "assets/ilha-movel-horizonte.webp",
+  "assets/ilha-movel-ilha.webp",
+  "assets/ilha-movel-marina-mapa.webp",
+  "assets/ilha-movel-marina-protege.webp",
+  "assets/ilha-movel-marina.webp",
+  "assets/ilha-movel-moradores.webp",
+  "assets/ilha-movel-objetos.webp",
+  "assets/ilha-movel-oficina.webp",
+  "assets/ilha-movel-otavio.webp",
+  "assets/ilha-movel-relato.webp",
+  "assets/ilha-movel-vila.webp",
+
   "assets/estudo-menino-espelho.pdf",
   "assets/mapa-menino-espelho.png",
   "assets/museu-amanhas-amizade.webp",
