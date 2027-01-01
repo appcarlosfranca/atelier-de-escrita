@@ -1,6 +1,6 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270101-v15';
+const CACHE=PREFIX+'20270101-v16';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
   "assets/vilao-aurora.webp",
