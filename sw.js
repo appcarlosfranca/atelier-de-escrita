@@ -1,8 +1,10 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20261231-v12';
+const CACHE=PREFIX+'20261231-v13';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/estudo-menino-espelho.pdf",
+  "assets/mapa-menino-espelho.png",
   "assets/museu-amanhas-amizade.webp",
   "assets/museu-amanhas-baltazar.webp",
   "assets/museu-amanhas-cena.webp",
