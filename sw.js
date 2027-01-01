@@ -1,8 +1,31 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270101-v16';
+const CACHE=PREFIX+'20270101-v17';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/clube-aliados.webp",
+  "assets/clube-beatriz.webp",
+  "assets/clube-caderno.webp",
+  "assets/clube-caio.webp",
+  "assets/clube-clube.webp",
+  "assets/clube-davi.webp",
+  "assets/clube-dilema.webp",
+  "assets/clube-espacos.webp",
+  "assets/clube-figuras.webp",
+  "assets/clube-final.webp",
+  "assets/clube-oficina.webp",
+  "assets/clube-organizacao.webp",
+  "assets/clube-outros.webp",
+  "assets/clube-patio.webp",
+  "assets/clube-percurso.webp",
+  "assets/clube-professores.webp",
+  "assets/clube-rafael-escolhe.webp",
+  "assets/clube-rafael-escuta.webp",
+  "assets/clube-rafael.webp",
+  "assets/clube-rivais.webp",
+  "assets/clube-talentos.webp",
+  "assets/clube-yasmin.webp",
+
   "assets/vilao-aurora.webp",
   "assets/vilao-biblioteca.webp",
   "assets/vilao-confronto.webp",
