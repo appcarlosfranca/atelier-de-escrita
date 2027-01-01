@@ -1,8 +1,29 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270101-v14';
+const CACHE=PREFIX+'20270101-v15';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/vilao-aurora.webp",
+  "assets/vilao-biblioteca.webp",
+  "assets/vilao-confronto.webp",
+  "assets/vilao-demissao.webp",
+  "assets/vilao-dragao.webp",
+  "assets/vilao-espacos.webp",
+  "assets/vilao-figuras.webp",
+  "assets/vilao-final.webp",
+  "assets/vilao-gabriel-protege.webp",
+  "assets/vilao-gabriel-revisa.webp",
+  "assets/vilao-gabriel.webp",
+  "assets/vilao-malvino.webp",
+  "assets/vilao-manuscrito.webp",
+  "assets/vilao-moradores.webp",
+  "assets/vilao-padaria.webp",
+  "assets/vilao-principe.webp",
+  "assets/vilao-quarto.webp",
+  "assets/vilao-rebeldia.webp",
+  "assets/vilao-reino.webp",
+  "assets/vilao-revisor.webp",
+
   "assets/ilha-movel-bento.webp",
   "assets/ilha-movel-cais.webp",
   "assets/ilha-movel-celeste.webp",
