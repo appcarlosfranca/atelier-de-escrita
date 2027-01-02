@@ -1,8 +1,31 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270102-v21';
+const CACHE=PREFIX+'20270102-v22';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/chover-aliados.webp",
+  "assets/chover-anuncio.webp",
+  "assets/chover-atlas-amigas.webp",
+  "assets/chover-atlas.webp",
+  "assets/chover-chuva.webp",
+  "assets/chover-colonia.webp",
+  "assets/chover-cronologia.webp",
+  "assets/chover-espacos.webp",
+  "assets/chover-estufa.webp",
+  "assets/chover-eva-chuva-gravada.webp",
+  "assets/chover-eva-helena.webp",
+  "assets/chover-eva-luna-conflito.webp",
+  "assets/chover-eva.webp",
+  "assets/chover-helena.webp",
+  "assets/chover-icaro.webp",
+  "assets/chover-luna.webp",
+  "assets/chover-memorias.webp",
+  "assets/chover-moradores.webp",
+  "assets/chover-partida.webp",
+  "assets/chover-pesquisa.webp",
+  "assets/chover-quarto.webp",
+  "assets/chover-terra.webp",
+
   "assets/flashcards-o-leilao-das-sombras-sem-dono.pdf",
   "assets/flashcards-a-cacada-ao-trovao-adormecido.pdf",
   "assets/flashcards-o-lago-onde-os-dragoes-deixam-as-asas.pdf",
