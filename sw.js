@@ -1,8 +1,10 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270102-v19';
+const CACHE=PREFIX+'20270102-v20';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/monumento-ideia.js",
+  "assets/flashcards-monumento-ao-heroi-que-nunca-existiu.pdf",
   "assets/colecao-50-dados-1.js",
   "assets/colecao-50-dados-2.js",
   "assets/colecao-50-dados-3.js",
