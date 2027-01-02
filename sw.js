@@ -1,8 +1,31 @@
 // Atelier de Escrita — resources are public, scoped to this app only.
 const PREFIX='atelier-escrita-pwa-';
-const CACHE=PREFIX+'20270101-v17';
+const CACHE=PREFIX+'20270102-v18';
 const BASE=self.registration.scope;
 const PUBLIC_FILES=[
+  "assets/cinema-aliados.webp",
+  "assets/cinema-anselmo.webp",
+  "assets/cinema-causos.webp",
+  "assets/cinema-chico.webp",
+  "assets/cinema-cronologia.webp",
+  "assets/cinema-dilema.webp",
+  "assets/cinema-empresario.webp",
+  "assets/cinema-entrevista.webp",
+  "assets/cinema-equipamento.webp",
+  "assets/cinema-espacos.webp",
+  "assets/cinema-espectadores.webp",
+  "assets/cinema-estrada.webp",
+  "assets/cinema-estreia.webp",
+  "assets/cinema-feira.webp",
+  "assets/cinema-figuras.webp",
+  "assets/cinema-montagem.webp",
+  "assets/cinema-moradores.webp",
+  "assets/cinema-praca.webp",
+  "assets/cinema-rosa-projecao.webp",
+  "assets/cinema-rosa-roteiro.webp",
+  "assets/cinema-rosa.webp",
+  "assets/cinema-zefinha.webp",
+
   "assets/clube-aliados.webp",
   "assets/clube-beatriz.webp",
   "assets/clube-caderno.webp",
